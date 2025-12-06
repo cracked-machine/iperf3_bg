@@ -22,7 +22,9 @@ RUN apt update -y && apt install -y \
     cmake \
     ninja-build \
     yq \
-    jq
+    jq \
+    python3 \
+    python3-pip
 
 # Install core build tools and networking utilities
 RUN apt update && apt install -y \
@@ -34,6 +36,7 @@ RUN apt update && apt install -y \
     net-tools \
     tcpdump \
     libpcap-dev \
+    iperf3 \
     sudo \
     gdb \
     valgrind \
